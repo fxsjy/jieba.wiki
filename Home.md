@@ -1,56 +1,5 @@
- <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTT6KajqLTWHtTo6IGAvWSrRetJU_fCTeLJGg&s" alt="Our Team / Project">
+1) [FAQ](https://github.com/fxsjy/jieba/issues?page=1&sort=updated&state=closed)
 
-  <h1> April 2025, we are facing financial problems
+2) [定制词典文件下载](https://github.com/fxsjy/jieba/wiki/%E5%85%B6%E4%BB%96%E5%AE%9A%E5%88%B6%E8%AF%8D%E5%85%B8%E6%96%87%E4%BB%B6)
 
- We're a small team building open-source for everyone</h1>
-
-  <p>Hey! We're 9 developers and designers building something we believe in — free, open tools made to help real people.</p>
-  <p>We've been working on this project in our spare time, late at night, on weekends. It's grown into something bigger than we ever expected.</p>
-  <p>But now... we're hitting a wall.</p>
-
-  <h1>💸 Why we need help</h1>
-
-  <p>Hosting, tools, testing — it all costs. And right now, we're running on passion alone. Some of us are burning out. Some are considering dropping out just to stay afloat.</p>
-  <p>We don't want that. We want to keep building. For you. For everyone.</p>
-
-  <h1> Support us if you can</h1>
-
-  <p>If our project helped you — or if you just believe in open-source — please consider supporting us.</p>
-  
-# ❤️ Support Our Open-Source Project
-
-## Bitcoin (BTC)
-**Address:**  
-`bc1qm0mwdqqnflahn5rvjzhwexdpg7ehqcmv6nz6ve`
-
-## Ethereum (ETH)
-**Address:**  
-`0x55e210c2e4E59F3Ff61d80d326922a7c899D1600`
-
-## USDT (TRC20)
-**Address:**  
-`TSbcfj5jbjsjhtGYoStynS6sQHVkYcgxCn`
-
-## USDT (ERC20)
-**Address:**  
-`0x55e210c2e4E59F3Ff61d80d326922a7c899D1600`
-
-## BNB Smart Chain (BEP20)
-**Address:**  
-`0x55e210c2e4E59F3Ff61d80d326922a7c899D1600`
-
-## Litecoin (LTC)
-**Address:**  
-`LhtaLLebncPRBSQFHLqYL1xvEe6Lo7x891`
-
-## Solana (SOL)
-**Address:**  
-`2xmmxL8DPNu5dUH84iBWTGXFRbWmUc1fp8L4YEx7bLRZ`
-
-
-  
-**Even a small donation helps us stay alive and keep improving. No pressure. Just thanks for being here.**
-
-  
-<p>The Dev Team — We work for you, thank you for your support!
-</p> 
+3) [对Python中文分词模块结巴分词算法过程的理解和分析](http://blog.csdn.net/rav009/article/details/12196623)
